@@ -33,8 +33,8 @@ class ReminderEditorViewModel(
     private val clock: () -> Long = { System.currentTimeMillis() }
 ) : ViewModel() {
 
-    var kind by mutableStateOf(ReminderKind.REMINDER)
-        private set
+    private var _kind by mutableStateOf(ReminderKind.REMINDER)
+    val kind: ReminderKind get() = _kind
     var hour by mutableStateOf((now.hour + 1) % 24)
         private set
     var minute by mutableStateOf(0)
@@ -43,8 +43,8 @@ class ReminderEditorViewModel(
         private set
     var label by mutableStateOf("")
         private set
-    var vibrate by mutableStateOf(true)
-        private set
+    private var _vibrate by mutableStateOf(true)
+    val vibrate: Boolean get() = _vibrate
 
     /** null = suara bawaan, "" = senyap, selain itu = URI nada pilihan. */
     var soundUri by mutableStateOf<String?>(null)
@@ -59,12 +59,12 @@ class ReminderEditorViewModel(
             viewModelScope.launch {
                 repository.get(reminderId)?.let {
                     existing = it
-                    kind = it.kind
+                    _kind = it.kind
                     hour = it.hour
                     minute = it.minute
                     daysMask = it.daysMask
                     label = it.label
-                    vibrate = it.vibrate
+                    _vibrate = it.vibrate
                     soundUri = it.soundUri
                 }
                 isLoaded = true
@@ -74,12 +74,12 @@ class ReminderEditorViewModel(
 
     fun setKind(value: ReminderKind) {
         // Nada alarm dan nada notifikasi berbeda jenis, jadi pilihan suara dikembalikan ke bawaan.
-        if (kind != value) soundUri = null
-        kind = value
+        if (_kind != value) soundUri = null
+        _kind = value
     }
 
     fun setVibrate(value: Boolean) {
-        vibrate = value
+        _vibrate = value
     }
 
     fun setSound(value: String?) {
