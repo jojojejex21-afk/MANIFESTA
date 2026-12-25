@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="affirmations">
+        <item>Aku layak mendapatkan semua yang kuinginkan.</item>
+        <item>Pikiranku sedang membentuk masa depan yang indah.</item>
+        <item>Aku menarik peluang yang selaras dengan tujuanku.</item>
+        <item>Setiap hari aku makin kuat dan percaya diri.</item>
+        <item>Aku memilih damai daripada khawatir.</item>
+        <item>Aku terbuka untuk menerima kelimpahan.</item>
+        <item>Aku percaya pada waktu terbaik dalam hidupku.</item>
+        <item>Mimpiku sah dan bisa kuraih.</item>
+        <item>Aku melepaskan apa yang tidak lagi berguna bagiku.</item>
+        <item>Aku bersyukur atas yang kumiliki dan terbuka untuk lebih banyak.</item>
+        <item>Aku mengambil langkah penuh inspirasi menuju tujuanku.</item>
+        <item>Aku sedang menjadi pribadi yang kuinginkan.</item>
+        <item>Hal-hal baik mengalir kepadaku dengan mudah.</item>
+        <item>Aku percaya pada kemampuanku menciptakan perubahan.</item>
+        <item>Aku pantas mendapatkan cinta, kebahagiaan, dan kesuksesan.</item>
+        <item>Hari ini aku fokus pada hal yang bisa kukendalikan.</item>
+        <item>Aku tenang, fokus, dan siap.</item>
+        <item>Energiku menarik orang dan momen yang positif.</item>
+        <item>Aku merayakan kemajuanku, sekecil apa pun.</item>
+        <item>Aku penulis kisah hidupku sendiri.</item>
+        <item>Aku menyambut awal baru dengan hati terbuka.</item>
+        <item>Aku berbicara pada diriku dengan lembut.</item>
+        <item>Aku tangguh dan terus melangkah.</item>
+        <item>Kelimpahan mengelilingiku dalam segala bentuk.</item>
+        <item>Aku menyelaraskan tindakanku dengan visiku.</item>
+        <item>Aku cukup, apa adanya.</item>
+        <item>Aku melepas keraguan dan melangkah dengan percaya.</item>
+        <item>Setiap tantangan mengajarkan hal berharga.</item>
+        <item>Aku sudah menjadi apa yang sedang kupanggil.</item>
+        <item>Mimpikan, yakini, wujudkan.</item>
+    </string-array>
+    <string-array name="viz_titles">
+        <item>Hari idealmu</item>
+        <item>Bertemu dirimu di masa depan</item>
+        <item>Adegan kesuksesan</item>
+    </string-array>
+    <string-array name="viz_descriptions">
+        <item>Perjalanan tenang melewati hari terbaikmu</item>
+        <item>Pertemuan singkat dengan dirimu yang sedang kamu wujudkan</item>
+        <item>Rasakan tujuanmu seolah sudah terwujud</item>
+    </string-array>
+    <string-array name="viz_1_steps">
+        <item>Duduklah dengan nyaman dan pejamkan mata. Tarik napas pelan tiga kali, biarkan bahumu melunak setiap kali menghembus.</item>
+        <item>Bayangkan dirimu bangun di hari idealmu. Perhatikan di mana kamu berada dan bagaimana cahaya di sekitarmu.</item>
+        <item>Lihat dirimu menjalani pagi. Apa yang kamu lakukan? Siapa yang bersamamu? Rasakan betapa tenang dan percaya dirinya kamu.</item>
+        <item>Beralih ke tengah harimu. Bayangkan pekerjaan atau kegiatan yang kamu sukai berjalan lancar, dan lihat dirimu menikmatinya.</item>
+        <item>Bayangkan malam hari. Rasakan syukur atas bagaimana hari ini berjalan dan perhatikan ketenangan di tubuhmu.</item>
+        <item>Tarik satu napas dalam lagi. Pertahankan perasaan ini, lalu perlahan buka mata, siap membawanya ke hari ini.</item>
+    </string-array>
+    <string-array name="viz_2_steps">
+        <item>Rileks dan bernapaslah perlahan. Biarkan tubuhmu santai dari kepala sampai ujung kaki.</item>
+        <item>Bayangkan sebuah jalan setapak menuju sebuah pintu. Berjalanlah ke sana, dan ketahuilah bahwa di baliknya ada dirimu di masa depan.</item>
+        <item>Buka pintunya. Lihat dirimu di masa depan berdiri di sana sambil tersenyum. Perhatikan penampilan, sikap berdiri, dan pakaiannya.</item>
+        <item>Rasakan perasaannya: tenang, bangga, bebas. Biarkan perasaan itu menyebar ke tubuhmu sendiri.</item>
+        <item>Tanyakan apa yang paling perlu kamu ketahui saat ini. Dengarkan tanpa menghakimi dan terima apa pun yang muncul.</item>
+        <item>Ucapkan terima kasih, berjalanlah kembali menyusuri jalan setapak, dan tarik napas dalam sebelum membuka mata.</item>
+    </string-array>
+    <string-array name="viz_3_steps">
+        <item>Pejamkan mata dan tarik napas perlahan. Pilih satu tujuan yang ingin kamu lihat terwujud.</item>
+        <item>Bayangkan saat tujuan itu baru saja terwujud. Di mana kamu berada? Apa yang kamu lihat di sekitarmu?</item>
+        <item>Dengarkan suara pada momen itu. Dengar suara orang, keheningan, atau musik yang menyertainya.</item>
+        <item>Rasakan di tubuhmu: kehangatan, keringanan, kebahagiaan. Biarkan dirimu tersenyum.</item>
+        <item>Ucapkan dalam hati: ini sudah menjadi milikku. Biarkan kalimat itu meresap.</item>
+        <item>Tarik napas perlahan dan kembalilah ke ruangan. Bawa perasaan ini ke langkah berikutnya.</item>
+    </string-array>
+    <string-array name="challenge7_tasks">
+        <item>Tulis satu hal yang jelas ingin kamu wujudkan.</item>
+        <item>Tulis tiga hal yang kamu syukuri.</item>
+        <item>Ucapkan afirmasimu dengan lantang tiga kali.</item>
+        <item>Luangkan lima menit untuk memvisualisasikan tujuanmu.</item>
+        <item>Lakukan satu langkah kecil menuju tujuanmu.</item>
+        <item>Lepaskan satu kekhawatiran atau pikiran pembatas dengan menuliskannya.</item>
+        <item>Rayakan kemajuanmu dan tulis apa yang kamu pelajari.</item>
+    </string-array>
+    <string-array name="challenge30_tasks">
+        <item>Tentukan tujuan terbesarmu bulan ini.</item>
+        <item>Tulis mengapa tujuan ini penting bagimu.</item>
+        <item>Mulai daftar syukur berisi lima hal.</item>
+        <item>Pilih satu afirmasi untuk diulang sepanjang bulan.</item>
+        <item>Visualisasikan tujuanmu selama lima menit.</item>
+        <item>Rapikan satu ruang kecil untuk memberi tempat bagi hal baru.</item>
+        <item>Tinjau minggu pertama dan catat satu kemenangan.</item>
+        <item>Tulis skrip hari idealmu.</item>
+        <item>Lakukan metode 369 sekali hari ini.</item>
+        <item>Jalan kaki 10 menit tanpa ponsel.</item>
+        <item>Tulis satu keyakinan pembatas dan ubah menjadi positif.</item>
+        <item>Lakukan latihan napas sebelum tidur.</item>
+        <item>Ceritakan tujuanmu kepada orang yang kamu percaya.</item>
+        <item>Tinjau minggu kedua dan catat satu kemenangan.</item>
+        <item>Ambil satu langkah berani menuju tujuanmu.</item>
+        <item>Tulis ucapan terima kasih untuk seseorang.</item>
+        <item>Baca atau dengarkan sesuatu yang menginspirasi.</item>
+        <item>Habiskan satu jam tanpa media sosial.</item>
+        <item>Visualisasikan perasaan telah mencapai tujuanmu.</item>
+        <item>Lakukan kebaikan tanpa diminta.</item>
+        <item>Tinjau minggu ketiga dan catat satu kemenangan.</item>
+        <item>Pecah tujuanmu menjadi tiga langkah yang lebih kecil.</item>
+        <item>Selesaikan satu langkah itu hari ini.</item>
+        <item>Tulis surat dari dirimu di masa depan.</item>
+        <item>Maafkan satu hal yang selama ini kamu pendam.</item>
+        <item>Luangkan waktu untuk sesuatu yang kamu sukai.</item>
+        <item>Latih afirmasimu di depan cermin.</item>
+        <item>Tinjau minggu keempat dan catat satu kemenangan.</item>
+        <item>Tulis apa yang telah kamu pelajari bulan ini.</item>
+        <item>Rayakan sejauh mana kamu melangkah dan tentukan tujuan berikutnya.</item>
+    </string-array>
+    <string-array name="academy_titles">
+        <item>Apa itu manifestasi?</item>
+        <item>Jelaskan apa yang kamu inginkan</item>
+        <item>Kekuatan keyakinan</item>
+        <item>Syukur dan saat ini</item>
+        <item>Tindakan yang terinspirasi</item>
+        <item>Melepas dan tetap konsisten</item>
+    </string-array>
+    <string-array name="academy_summaries">
+        <item>Ide di balik mengubah niat menjadi kenyataan</item>
+        <item>Ubah keinginan samar menjadi tujuan yang jelas</item>
+        <item>Bagaimana keyakinan membentuk pilihanmu</item>
+        <item>Mengapa menghargai hari ini membuka jalan bagi hal lebih banyak</item>
+        <item>Mimpi tumbuh saat kamu bertindak</item>
+        <item>Lepaskan kendali dan bangun praktik yang stabil</item>
+    </string-array>
+    <string-array name="academy_1_body">
+        <item>Manifestasi adalah praktik menetapkan niat yang jelas, meyakini bahwa itu mungkin, dan mengambil langkah menujunya.</item>
+        <item>Ini bukan sihir. Praktik ini bekerja dengan membentuk fokus, kebiasaan, dan peluang yang kamu sadari.</item>
+        <item>Dalam kursus ini kamu akan mempelajari enam ide sederhana yang bisa diterapkan setiap hari.</item>
+    </string-array>
+    <string-array name="academy_2_body">
+        <item>Keinginan yang samar sulit ditindaklanjuti. Mulailah dengan menulis apa yang kamu inginkan dalam satu kalimat yang jelas.</item>
+        <item>Tambahkan mengapa hal itu penting bagimu. Alasan yang bermakna membuatmu bertahan saat keadaan sulit.</item>
+        <item>Tentukan jangka waktu dan pecah tujuan menjadi langkah kecil yang bisa kamu mulai minggu ini.</item>
+    </string-array>
+    <string-array name="academy_3_body">
+        <item>Keyakinanmu tentang dirimu memengaruhi apa yang kamu coba dan apa yang kamu hindari.</item>
+        <item>Perhatikan pikiran seperti aku tidak bisa dan tulis ulang menjadi aku sedang belajar caranya.</item>
+        <item>Ulangi afirmasi yang terasa masuk akal, lalu dukung dengan bukti kecil dari kehidupan sehari-hari.</item>
+    </string-array>
+    <string-array name="academy_4_body">
+        <item>Syukur melatih pikiranmu untuk memperhatikan hal yang sudah baik.</item>
+        <item>Setiap hari tulis tiga hal yang kamu hargai, sekecil apa pun.</item>
+        <item>Pikiran yang bersyukur terasa lebih tenang dan terbuka, sehingga lebih mudah melihat peluang.</item>
+    </string-array>
+    <string-array name="academy_5_body">
+        <item>Niat membutuhkan tindakan. Tanyakan pada dirimu langkah kecil apa yang bisa kamu ambil hari ini.</item>
+        <item>Tindakan yang terinspirasi terasa seperti dorongan alami, bukan tekanan. Ikutilah, meski langkahnya kecil.</item>
+        <item>Kemajuan datang dari banyak langkah kecil yang diulang dari waktu ke waktu.</item>
+    </string-array>
+    <string-array name="academy_6_body">
+        <item>Setelah menetapkan niat, lepaskan kebutuhan untuk mengendalikan setiap detail.</item>
+        <item>Tetap konsisten dengan praktikmu: menulis jurnal, memvisualisasikan, dan bertindak secara rutin.</item>
+        <item>Bersabarlah dan bersikap baik pada dirimu. Tinjau kemajuanmu sering-sering dan sesuaikan rencana bila perlu.</item>
+    </string-array>
+    <string-array name="guide_titles">
+        <item>Yang sejenis menarik yang sejenis</item>
+        <item>Pikiran membentuk perasaan</item>
+        <item>Jelas dulu</item>
+        <item>Rasakan sekarang</item>
+        <item>Bertindaklah</item>
+        <item>Percaya dan lepaskan</item>
+    </string-array>
+    <string-array name="guide_summaries">
+        <item>Fokusmu membentuk apa yang kamu sadari</item>
+        <item>Pikiran, perasaan, dan tindakan saling terhubung</item>
+        <item>Ketahui dengan tepat apa yang kamu inginkan</item>
+        <item>Terhubung dengan perasaan tujuanmu</item>
+        <item>Mimpi butuh rencana dan usaha</item>
+        <item>Bersabarlah dan berhenti memaksa</item>
+    </string-array>
+    <string-array name="guide_1_body">
+        <item>Hukum tarik-menarik adalah gagasan bahwa pikiran dan perasaan positif cenderung sejalan dengan pengalaman positif.</item>
+        <item>Apa pun keyakinanmu tentangnya, memperhatikan apa yang kamu inginkan membantumu melihat dan memanfaatkan peluang.</item>
+    </string-array>
+    <string-array name="guide_2_body">
+        <item>Pikiranmu memengaruhi perasaanmu, dan perasaanmu memengaruhi apa yang kamu lakukan.</item>
+        <item>Memilih pikiran yang membantu adalah cara praktis untuk mengubah harimu.</item>
+    </string-array>
+    <string-array name="guide_3_body">
+        <item>Niat yang jelas lebih mudah difokuskan daripada harapan yang samar.</item>
+        <item>Tuliskan dalam kalimat masa kini, seolah sedang terwujud.</item>
+    </string-array>
+    <string-array name="guide_4_body">
+        <item>Visualisasi membantumu merasakan seperti apa rasanya mencapai tujuan.</item>
+        <item>Perasaan itu dapat meningkatkan motivasi dan percaya diri, jadi latih selama beberapa menit setiap hari.</item>
+    </string-array>
+    <string-array name="guide_5_body">
+        <item>Hukum tarik-menarik bekerja paling baik bersama usaha. Mimpi membutuhkan rencana.</item>
+        <item>Pilih satu tindakan setiap hari yang membawamu lebih dekat pada apa yang kamu inginkan.</item>
+    </string-array>
+    <string-array name="guide_6_body">
+        <item>Hasil jarang datang sesuai jadwal tetap. Tetaplah terbuka pada jalan baru.</item>
+        <item>Percayai prosesnya, jaga praktikmu tetap stabil, dan lepaskan keterikatan pada bagaimana persisnya hal itu terjadi.</item>
+    </string-array>
+    <string-array name="ritual_morning_suggestions">
+        <item>Minum segelas air</item>
+        <item>Ucapkan afirmasimu</item>
+        <item>Bernapas perlahan selama dua menit</item>
+        <item>Tulis satu hal yang kamu syukuri</item>
+        <item>Tentukan prioritas utamamu hari ini</item>
+    </string-array>
+    <string-array name="ritual_evening_suggestions">
+        <item>Renungkan tiga momen baik</item>
+        <item>Tulis di jurnal syukur</item>
+        <item>Rapikan untuk esok hari</item>
+        <item>Bernapas perlahan selama dua menit</item>
+        <item>Simpan ponselmu</item>
+    </string-array>
+</resources>

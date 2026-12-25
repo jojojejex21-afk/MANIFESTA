@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Manifesta" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/manifesta_beige</item>
+        <item name="android:colorPrimary">@color/manifesta_lavender_deep</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- Splash: latar lavender tua dengan ikon sparkle putih; transisi ke tema utama otomatis. -->
+    <style name="Theme.Manifesta.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/manifesta_lavender_deep</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="windowSplashScreenAnimationDuration">600</item>
+        <item name="postSplashScreenTheme">@style/Theme.Manifesta</item>
+    </style>
+</resources>
