@@ -2,6 +2,7 @@ package com.manifesta.app.ui.breathing
 
 import androidx.annotation.StringRes
 import androidx.compose.foundation.background
+import androidx.compose.runtime.withFrameMillis
 import androidx.compose.foundation.border
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement

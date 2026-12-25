@@ -6,6 +6,8 @@ import com.manifesta.app.ui.journal.journalTypeForFeature
 
 /** Rute di luar navigasi bawah. */
 object Routes {
+    const val ARG_TYPE = "type"
+    const val ARG_ID = "id"
     const val SETTINGS = "settings"
     const val BACKUP = "backup"
     const val AFFIRMATIONS = "affirmations"
@@ -30,8 +32,6 @@ object Routes {
     const val CHALLENGE = "challenge/{$ARG_TYPE}"
     const val GOAL_PROGRESS = "goal_progress"
 
-    const val ARG_TYPE = "type"
-    const val ARG_ID = "id"
     const val JOURNAL_LIST = "journal/{$ARG_TYPE}"
     const val GOAL_EDIT = "goals/edit?$ARG_ID={$ARG_ID}"
     const val JOURNAL_EDIT = "journal/{$ARG_TYPE}/edit?$ARG_ID={$ARG_ID}"

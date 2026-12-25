@@ -163,11 +163,12 @@ fun KetertarikanScreen(onBack: () -> Unit) {
                             .horizontalScroll(rememberScrollState()),
                         horizontalArrangement = Arrangement.spacedBy(8.dp)
                     ) {
-                        phrases.forEach { p ->
+                        val phraseTexts = phrases.map { stringResource(it) }
+                        phraseTexts.forEach { text ->
                             FilterChip(
-                                selected = kalimat == stringResource(p),
-                                onClick = { kalimat = stringResource(p) },
-                                label = { Text(stringResource(p)) }
+                                selected = kalimat == text,
+                                onClick = { kalimat = text },
+                                label = { Text(text) }
                             )
                         }
                     }
